@@ -1,0 +1,9 @@
+print("Tu es dans une forêt. Que fais-tu ?")
+choix = input("A) Suivre le chemin B) Explorer les arbres : ")
+
+if choix.upper() == "A":
+    print("Tu trouves une maison abandonnée.")
+elif choix.upper() == "B":
+    print("Tu découvres une clairière avec un lac.")
+else:
+    print("Choix invalide")
